@@ -11,7 +11,7 @@ sourceSets {
         java.srcDir '../shared/src/main/java'
         def skijaSources = atomlibSkijaHostGl ? 'skijaHostGl' : atomlibSkijaExperiment ? 'skijaExperiment' : 'skijaPublished'
         java.srcDir "../shared/src/${skijaSources}/java"
-        if (renderVersions.loader != 'fabric') java.srcDir '../shared/src/mojmap/java'
+        if (renderVersions.loader != 'fabric' && renderVersions.remap != false) java.srcDir '../shared/src/mojmap/java'
         resources.srcDir '../shared/src/main/resources'
     }
     hiddenGlTest {

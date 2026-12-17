@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "release": "0.10.0-hotfix",
+  "platforms": {
+    "linux-x64": {
+      "skija": {
+        "name": "skija-linux-x64-0.143.18.jar",
+        "version": "0.143.18",
+        "urls": [
+          "https://maven.aliyun.com/repository/central/io/github/humbleui/skija-linux-x64/0.143.18/skija-linux-x64-0.143.18.jar",
+          "https://repo.maven.apache.org/maven2/io/github/humbleui/skija-linux-x64/0.143.18/skija-linux-x64-0.143.18.jar"
+        ],
+        "size": 11726338,
+        "sha256": "5cd38df049594bf7bba7a82bad9caf1919f85404b5b12f074d7d7ba1961d7bfd",
+        "file": {
+          "path": "io/github/humbleui/skija/linux/x64/libskija.so",
+          "packPath": "skija/0.143.18/libskija.so",
+          "size": 28259768,
+          "sha256": "dd972f02b5289ec323a783113ba4c4770ab7fbe5c282af554a4cc0a48c4e67e9"
+        }
+      },
+      "yoga": {
+        "3.4.3": {
+          "name": "lwjgl-yoga-3.4.3-natives-linux.jar",
+          "version": "3.4.3",
+          "urls": [
+            "https://maven.aliyun.com/repository/central/org/lwjgl/lwjgl-yoga/3.4.3/lwjgl-yoga-3.4.3-natives-linux.jar",
+            "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-yoga/3.4.3/lwjgl-yoga-3.4.3-natives-linux.jar"
+          ],
+          "size": 58277,
+          "sha256": "42c4c436b17d96372a96fb12992a1b4a6941a6d951f58147a1033d9433337ccf",
+          "file": {
+            "path": "linux/x64/org/lwjgl/yoga/liblwjgl_yoga.so",
+            "packPath": "yoga/3.4.3/liblwjgl_yoga.so",
+            "size": 133472,
+            "sha256": "b7a7e05672df2323510e2b166a4960fcc8d7f8af21461f49b482eb3e1d4829df"
+          }
+        }
+      },
+      "bundle": {
+        "name": "atomlib-natives-0.8.0-fabric-26.3-linux-x64.zip",
+        "urls": [],
+        "size": 28412044,
+        "sha256": "75b12d429893735e8da0691d36c259937de4e7cf1b97f1f29c7b315b0e02c574"
+      }
+    },
+    "linux-arm64": {
+      "skija": {
+        "name": "skija-linux-arm64-0.143.18.jar",
+        "version": "0.143.18",
+        "urls": [
+          "https://maven.aliyun.com/repository/central/io/github/humbleui/skija-linux-arm64/0.143.18/skija-linux-arm64-0.143.18.jar",
+          "https://repo.maven.apache.org/maven2/io/github/humbleui/skija-linux-arm64/0.143.18/skija-linux-arm64-0.143.18.jar"
+        ],
+        "size": 11373876,
+        "sha256": "7b4686d30f477317bbf84af461b28a76b7783cbea2177d72f4b3f3e024fd81bd",
+        "file": {
+          "path": "io/github/humbleui/skija/linux/arm64/libskija.so",
+          "packPath": "skija/0.143.18/libskija.so",
+          "size": 27570024,
+          "sha256": "2627ea832d5ff234d2c6a71a95571ce56bc5ff8deece8f6a3bcd8f228c54e856"
+        }
+      },
+      "yoga": {
+        "3.4.3": {
+          "name": "lwjgl-yoga-3.4.3-natives-linux-arm64.jar",
+          "version": "3.4.3",
+          "urls": [
+            "https://maven.aliyun.com/repository/central/org/lwjgl/lwjgl-yoga/3.4.3/lwjgl-yoga-3.4.3-natives-linux-arm64.jar",
+            "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-yoga/3.4.3/lwjgl-yoga-3.4.3-natives-linux-arm64.jar"
+          ],
+          "size": 50112,
+          "sha256": "6b7c619047a56dfb82562340e6734a4c0e9f2f6c50be22fc5e2034e58fb03935",
+          "file": {
+            "path": "linux/arm64/org/lwjgl/yoga/liblwjgl_yoga.so",
+            "packPath": "yoga/3.4.3/liblwjgl_yoga.so",
+            "size": 108776,
+            "sha256": "08e2bfdcd8a939f8721982d94223ec0c293dc448dab552987aa46e47ae181192"
+          }
+        }
+      },
+      "bundle": {
+        "name": "atomlib-natives-0.8.0-fabric-26.3-linux-arm64.zip",
+        "urls": [],
+        "size": 27697616,
+        "sha256": "c0e28bad3fe76da67e0f14b7b1baa600a14f2b882d4b09d91a2abdb12e95b966"
+      }
+    },
+    "macos-x64": {
+      "skija": {
+        "name": "skija-macos-x64-0.143.18.jar",
+        "version": "0.143.18",
+        "urls": [
+          "https://maven.aliyun.com/repository/central/io/github/humbleui/skija-macos-x64/0.143.18/skija-macos-x64-0.143.18.jar",
+          "https://repo.maven.apache.org/maven2/io/github/humbleui/skija-macos-x64/0.143.18/skija-macos-x64-0.143.18.jar"
+        ],
+        "size": 11255818,
+        "sha256": "60e45c13561867da7a57eb4d5f66ca7889e1a8cf915b94eb4bd328c3cd563c55",
+        "file": {
+          "path": "io/github/humbleui/skija/macos/x64/libskija.dylib",
+          "packPath": "skija/0.143.18/libskija.dylib",
+          "size": 27079080,
+          "sha256": "6ecae551c3918491ef6fe6132f725a6bb7d9873bbb006ff303cc2d0199b5dda9"
+        }
+      },
+      "yoga": {
+        "3.4.3": {
+          "name": "lwjgl-yoga-3.4.3-natives-macos.jar",
+          "version": "3.4.3",
+          "urls": [
+            "https://maven.aliyun.com/repository/central/org/lwjgl/lwjgl-yoga/3.4.3/lwjgl-yoga-3.4.3-natives-macos.jar",
+            "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-yoga/3.4.3/lwjgl-yoga-3.4.3-natives-macos.jar"
+          ],
+          "size": 61961,
+          "sha256": "a44256f5bea91ccac8d507549b0b37d41d7ca78237b8b17dcb8217136c16a2c7",
+          "file": {
+            "path": "macos/x64/org/lwjgl/yoga/liblwjgl_yoga.dylib",
+            "packPath": "yoga/3.4.3/liblwjgl_yoga.dylib",
+            "size": 157328,
+            "sha256": "9a717674c109714d875d921d10ca939b3f2b58368520d5c3648e9300f82f198a"
+          }
+        }
+      },
+      "bundle": {
+        "name": "atomlib-natives-0.8.0-fabric-26.3-macos-x64.zip",
+        "urls": [],
+        "size": 27255224,
+        "sha256": "af4620b6d314c25dc9cde31c2e724b4241218f71cda937e8ad8d86f1a6d3d75e"
+      }
+    },
+    "macos-arm64": {
+      "skija": {
+        "name": "skija-macos-arm64-0.143.18.jar",
+        "version": "0.143.18",
+        "urls": [
+          "https://maven.aliyun.com/repository/central/io/github/humbleui/skija-macos-arm64/0.143.18/skija-macos-arm64-0.143.18.jar",
+          "https://repo.maven.apache.org/maven2/io/github/humbleui/skija-macos-arm64/0.143.18/skija-macos-arm64-0.143.18.jar"
+        ],
+        "size": 10718944,
+        "sha256": "196fde12e957bdc308010321511b671bfc167dbe3776bfc7c3749fc2965b05bd",
+        "file": {
+          "path": "io/github/humbleui/skija/macos/arm64/libskija.dylib",
+          "packPath": "skija/0.143.18/libskija.dylib",
+          "size": 25756912,
+          "sha256": "27f9ca173a4e9a9849d41a98a18804f7b2fe30b800981e56ad4673f766036ab5"
+        }
+      },
+      "yoga": {
+        "3.4.3": {
+          "name": "lwjgl-yoga-3.4.3-natives-macos-arm64.jar",
+          "version": "3.4.3",
+          "urls": [
+            "https://maven.aliyun.com/repository/central/org/lwjgl/lwjgl-yoga/3.4.3/lwjgl-yoga-3.4.3-natives-macos-arm64.jar",
+            "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-yoga/3.4.3/lwjgl-yoga-3.4.3-natives-macos-arm64.jar"
+          ],
+          "size": 50158,
+          "sha256": "956fe2bd3ed8b23eb3380f1aae955531ab3da758ea124a22a1b474a3cf775478",
+          "file": {
+            "path": "macos/arm64/org/lwjgl/yoga/liblwjgl_yoga.dylib",
+            "packPath": "yoga/3.4.3/liblwjgl_yoga.dylib",
+            "size": 162208,
+            "sha256": "7db4f4c220ce405a53df19ec73c8dcd91ea7bf60913ef95d78c59f2944929e77"
+          }
+        }
+      },
+      "bundle": {
+        "name": "atomlib-natives-0.8.0-fabric-26.3-macos-arm64.zip",
+        "urls": [],
+        "size": 25937948,
+        "sha256": "d375a4a65879b60a1cdc8b97cd8f935ecf6b3ba01528d92bb3aebda6b1931a52"
+      }
+    }
+  }
+}

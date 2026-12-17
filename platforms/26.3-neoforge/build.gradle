@@ -1,0 +1,11 @@
+plugins { id 'java-library'; id 'maven-publish'; id 'net.neoforged.moddev' version '2.0.150' }
+neoForge {
+    version = '26.3.0.119'
+    mods { atomlib { sourceSet sourceSets.main } }
+}
+
+ext.atomlibTargetKey = '26.3-neoforge'
+ext.atomlibNativeManifest = file('native-artifacts.json')
+apply from: '../../gradle/atomlib-dependencies.gradle'
+apply from: '../../gradle/module-layout.gradle'
+apply from: '../../gradle/render-adapter.gradle'
